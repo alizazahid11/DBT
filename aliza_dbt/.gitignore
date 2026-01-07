@@ -1,0 +1,5 @@
+
+target/
+dbt_packages/
+logs/
+aliza_dbt/profiles.yml
